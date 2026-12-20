@@ -19,6 +19,7 @@ How I name, review, document and ship projects across macOS, .NET and the web.
 | Branches, pull requests and protecting main | [Git workflow](git-workflow.md) |
 | Commit subjects, scopes and breaking changes | [Commit conventions](commit-conventions.md) |
 | README, issue templates and coding agents | [Documentation](documentation.md) |
+| Choosing current APIs, SDK availability and fallbacks | [API review](api-review.md) |
 | Native macOS screenshots and paired appearances | [Screenshots](screenshots.md) |
 | Dependencies, sensitive data and reporting | [Security practices](security-practices.md) |
 | Version numbers, tags, checksums and rollback | [Releases](releases.md) |

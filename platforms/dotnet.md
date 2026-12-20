@@ -1,5 +1,7 @@
 # .NET
 
+Follow the [API review](../api-review.md). Check framework and package release notes, target framework support and the SDK selected by `global.json` where present.
+
 State the supported SDK, target frameworks and the solution or project path. Use the repository’s SDK selection, .editorconfig and nullable settings. Document workloads, environment variables and local services.
 
 ```sh

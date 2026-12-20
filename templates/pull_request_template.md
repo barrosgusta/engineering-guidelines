@@ -10,5 +10,6 @@
 
 <!-- Describe data, migration, release and rollback implications or mark as inapplicable. -->
 
+- [ ] Checked current official API documentation, release notes and SDK support. Recorded the decision, availability and fallback checks, or marked this inapplicable.
 - [ ] Reviewed the diff and updated affected tests and docs.
 - [ ] Removed private data from examples, logs and screenshots.

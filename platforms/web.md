@@ -1,5 +1,7 @@
 # Web
 
+Follow the [API review](../api-review.md). Compare the supported browsers and runtime versions with current compatibility data. Test feature detection and the fallback in a browser that lacks the capability.
+
 Provide a stable demo with resettable synthetic data and a local fallback. List the runtime version, package manager, lockfile, required environment variables and service dependencies. Keep credentials out of browser bundles.
 
 For an npm app with these scripts, run from the lockfile directory.
